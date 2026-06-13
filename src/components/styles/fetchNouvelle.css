@@ -1,0 +1,182 @@
+/* FetchNouvelle.css */
+
+/* Conteneur principal de la recherche */
+.search-container {
+  max-width: 600px;
+  margin: 2rem auto 0;
+  padding: 0 1rem;
+}
+
+/* Conteneur de la barre de recherche (input + bouton sur la même ligne) */
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.search-bar input {
+  flex: 1; /* Prend tout l'espace restant */
+  padding: 12px 20px;
+  font-size: 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 30px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.search-bar input:focus {
+  border-color: #0077ff;
+  box-shadow: 0 0 0 3px rgba(0, 119, 255, 0.2);
+}
+
+.search-bar button {
+  background-color: #0077ff;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+  white-space: nowrap; /* Empêche le texte du bouton de passer à la ligne */
+}
+
+.search-bar button:hover {
+  background-color: #005bb5;
+}
+
+/* Texte de chargement */
+.loading-text {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #0077ff;
+  margin: 2rem 0;
+}
+
+/* Conteneur des cartes */
+.cards {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Grille responsive avec largeur maximale pour chaque carte */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Chaque carte a une largeur maximale pour éviter qu'elle ne soit trop large sur les grands écrans */
+.news-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  max-width: 100%; /* S'adapte à la colonne */
+}
+
+.news-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Image de l'article */
+.news-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Contenu texte de la carte */
+.news-content {
+  padding: 1rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.news-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin: 0 0 0.5rem 0;
+  line-height: 1.4;
+}
+
+.news-title a {
+  text-decoration: none;
+  color: #1a1a1a;
+  transition: color 0.2s;
+}
+
+.news-title a:hover {
+  color: #0077ff;
+}
+
+.news-description {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  flex: 1;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3; /* Limite la description à 3 lignes */
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.read-more {
+  align-self: flex-start;
+  background: none;
+  color: #0077ff;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: auto;
+  border-top: 1px solid #eee;
+  padding-top: 0.75rem;
+  width: 100%;
+  text-align: center;
+  transition: color 0.2s;
+}
+
+.read-more:hover {
+  color: #005bb5;
+  text-decoration: underline;
+}
+
+/* Message "aucun résultat" */
+.no-results {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #666;
+  margin-top: 3rem;
+  padding: 2rem;
+  background: #f9f9f9;
+  border-radius: 16px;
+}
+
+/* Responsive pour petits écrans */
+@media (max-width: 640px) {
+  .card-grid {
+    gap: 1rem;
+    grid-template-columns: 1fr; /* Une seule colonne sur mobile */
+  }
+
+  .news-title {
+    font-size: 1.1rem;
+  }
+
+  .search-bar {
+    flex-wrap: wrap; /* Sur très petit écran, le bouton passe en dessous */
+  }
+
+  .search-bar button {
+    width: 100%;
+    margin-top: 8px;
+  }
+}
