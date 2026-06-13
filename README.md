@@ -2,8 +2,8 @@
 
 **Nouvel** is a modern, responsive React application that fetches and displays the latest news from the [NewsAPI](https://newsapi.org/). Users can search for any topic, and the app shows relevant articles in beautiful card layout. Built with React hooks and custom CSS.
 
-![App Screenshot](./screenshot.png)  
-*(Replace with an actual screenshot of your app)*
+
+<img width="1366" height="646" alt="nouvel screen shot" src="https://github.com/user-attachments/assets/2ea10ef8-cac2-4163-84ad-5073f3c16b47" />
 
 ## ✨ Features
 
@@ -17,7 +17,7 @@
 ## 🚀 Live Demo
 
 Check out the live version on Vercel:  
-👉 **[https://nouvel.vercel.app](https://nouvel.vercel.app)** *(replace with your actual Vercel URL)*
+👉 https://news-tawny-eta.vercel.app/
 
 ## 🛠️ Installation & Setup
 
@@ -34,3 +34,4 @@ Follow these steps to run the project locally.
 ```bash
 git clone https://github.com/your-username/nouvel.git
 cd nouvel
+npm install
