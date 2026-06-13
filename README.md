@@ -1,16 +1,36 @@
-# React + Vite
+# 📰 Nouvel – Your Daily News Hub
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Nouvel** is a modern, responsive React application that fetches and displays the latest news from the [NewsAPI](https://newsapi.org/). Users can search for any topic, and the app shows relevant articles in beautiful card layout. Built with React hooks and custom CSS.
 
-Currently, two official plugins are available:
+![App Screenshot](./screenshot.png)  
+*(Replace with an actual screenshot of your app)*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 🔍 **Search news** by keyword (powered by NewsAPI `everything` endpoint)
+- 🌎 **Top headlines** for the US shown by default
+- 📱 **Fully responsive** – works on desktop, tablet, and mobile
+- 🃏 **Card‑based design** with images (when available), titles, descriptions, and "Read more" links
+- ⚡ Fast loading state indicator
+- 🧹 Clean and modular code (React + CSS modules)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Live Demo
 
-## Expanding the ESLint configuration
+Check out the live version on Vercel:  
+👉 **[https://nouvel.vercel.app](https://nouvel.vercel.app)** *(replace with your actual Vercel URL)*
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Installation & Setup
+
+Follow these steps to run the project locally.
+
+### Prerequisites
+
+- Node.js (v14 or higher)
+- npm or yarn
+- A free API key from [NewsAPI](https://newsapi.org/register)
+
+### Step 1: Clone the repository
+
+```bash
+git clone https://github.com/your-username/nouvel.git
+cd nouvel
